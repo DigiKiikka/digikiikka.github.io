@@ -1186,3 +1186,26 @@ body.mobile-nav-active #mobile-nav-toggle {
   color: inherit !important;
   text-decoration: none !important;
 }
+#announcement-banner {
+  background-color: #0c2e8a;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px 15px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  border-bottom: 3px solid #50d8af;
+}
+
+#announcement-banner p {
+  margin: 0;
+}
+
+#announcement-banner a {
+  color: #50d8af;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+#announcement-banner a:hover {
+  color: #ffffff;
+}
